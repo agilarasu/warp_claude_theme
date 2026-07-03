@@ -1,0 +1,26 @@
+name: Claude Dark
+accent: "#cc785c"
+background: "#141413"
+foreground: "#a09d96"
+details: darker
+
+terminal_colors:
+  normal:
+    black: "#141413"
+    red: "#c64545"
+    green: "#5db872"
+    yellow: "#d4a017"
+    blue: "#5db8a6"
+    magenta: "#6c6a64"
+    cyan: "#5db8a6"
+    white: "#a09d96"
+
+  bright:
+    black: "#6c6a64"
+    red: "#cc785c"
+    green: "#5db872"
+    yellow: "#e8a55a"
+    blue: "#5db8a6"
+    magenta: "#8e8b82"
+    cyan: "#5db8a6"
+    white: "#faf9f5"

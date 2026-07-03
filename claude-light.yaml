@@ -1,0 +1,26 @@
+name: Claude Light
+accent: "#cc785c"
+background: "#f5f0e8"
+foreground: "#141413"
+details: lighter
+
+terminal_colors:
+  normal:
+    black: "#141413"
+    red: "#c64545"
+    green: "#5db872"
+    yellow: "#d4a017"
+    blue: "#5db8a6"
+    magenta: "#6c6a64"
+    cyan: "#5db8a6"
+    white: "#7a6a60"
+
+  bright:
+    black: "#5a4a40"
+    red: "#cc785c"
+    green: "#5db872"
+    yellow: "#e8a55a"
+    blue: "#5db8a6"
+    magenta: "#8e8b82"
+    cyan: "#5db8a6"
+    white: "#141413"
